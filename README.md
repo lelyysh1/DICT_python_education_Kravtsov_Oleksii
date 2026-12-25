@@ -1,3 +1,3 @@
-Kravtsov Oleksii 529-ct
+Kravtsov Oleksii 529k
 
 Bogdan Kovalenko
