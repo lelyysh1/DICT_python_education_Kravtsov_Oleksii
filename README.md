@@ -1,3 +1,3 @@
-Kirill Pereshyvalov Kirill 519-ct
+Kravtsov Oleksii 529-ct
 
 Bogdan Kovalenko
