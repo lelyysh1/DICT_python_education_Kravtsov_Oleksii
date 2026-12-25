@@ -1,6 +1,7 @@
-name Oleksii Kravtsov 529K
+Oleksii Kravtsov 529K
 
-Галина Анатоліївна Проскура
+Bogdan Kovalenko
+
 
 
 
